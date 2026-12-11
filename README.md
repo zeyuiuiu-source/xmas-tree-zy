@@ -2,6 +2,9 @@
 
 一棵会写代码的 3D 圣诞树。单文件、零构建，双击就能全屏运行。
 
+- **在线玩**：<https://zeyuiuiu-source.github.io/winter-memories/>（导演模式加 `?demo=1`）
+- **下载到桌面**：[christmas-tree.html](https://github.com/zeyuiuiu-source/winter-memories/releases/download/v1.0.0/christmas-tree.html) —— 双击用浏览器打开即可
+
 - 七层冷杉造型，16,000 簇松针，随晚风轻微摆动
 - 三套可丝滑切换的主题：暖金电影夜 / 樱花粉雪梦境 / 冰蓝极境
 - 14 张手绘拍立得，点开飞到屏幕中央，附带日期与一句回忆
